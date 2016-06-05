@@ -17,18 +17,12 @@
  MAKO_TEMPLATES['main'] = ['/edx/app/edxapp/edx-platform/edx_telegram_bot/edx_telegram_bot/templates/lms'] + \
               MAKO_TEMPLATES['main']
 
+==Change /edx/app/edxapp/edx-platform/cms/envs/common.py==
 
-In `cms/envs/common.py` :
+'''Override default course page template''' 
 
-- override default course page template 
-    ```
-    ...
-    
     MAKO_TEMPLATES['main'] = ['/edx/app/edxapp/edx-platform/edx_telegram_bot/edx_telegram_bot/templates/cms'] + \
                              MAKO_TEMPLATES['main']
-    ...
-    ```
-'''
 
 Add bot settings (to the end of /edx/app/edxapp/edx-platform/lms/envs/common.py) (https://core.telegram.org/bots#3-how-do-i-create-a-bot)'''
 
