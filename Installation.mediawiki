@@ -24,7 +24,8 @@
     MAKO_TEMPLATES['main'] = ['/edx/app/edxapp/edx-platform/edx_telegram_bot/edx_telegram_bot/templates/cms'] + \
                              MAKO_TEMPLATES['main']
 
-Add bot settings (to the end of /edx/app/edxapp/edx-platform/lms/envs/common.py) (https://core.telegram.org/bots#3-how-do-i-create-a-bot)'''
+==Add bot settings==
+(to the end of /edx/app/edxapp/edx-platform/lms/envs/common.py) (https://core.telegram.org/bots#3-how-do-i-create-a-bot)'''
 
  #token - bot token recieved by BotFather bot.
  #bot_name - your bot username
